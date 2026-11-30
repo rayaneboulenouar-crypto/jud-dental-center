@@ -55,7 +55,6 @@ function Page() {
         <Reasons />
         <Reviews />
         <Booking />
-        <Blog />
         <Faq />
       </main>
 
