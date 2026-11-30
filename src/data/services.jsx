@@ -1,0 +1,50 @@
+// Section « Nos soins » : une carte par soin
+// position = place de la carte à l'écran (pos-1 … pos-4, voir le CSS)
+export const services = [
+  {
+    position: "pos-1",
+    tag: { fr: "Implantologie", ar: "زراعة الأسنان" },
+    title: { fr: <>Implants<br />dentaires</>, ar: <>زراعة<br />الأسنان</> },
+    text: { fr: "Une dent manquante remplacée par une dent fixe, qui ne bouge pas et se brosse comme les autres. Vous remangez de tout, sans appareil à retirer le soir.", ar: "سن مفقودة تُعوَّض بسن ثابتة، لا تتحرك وتُنظَّف مثل باقي الأسنان. تأكل كل شيء من جديد، بدون جهاز تنزعه في الليل." },
+    image: "images/implant-dentaire.webp",
+    width: 768,
+    height: 1376,
+    alt: { fr: "Implant dentaire : vis, pilier et couronne", ar: "نموذج زراعة أسنان" },
+  },
+  {
+    position: "pos-2",
+    tag: { fr: "Esthétique", ar: "التجميل" },
+    title: { fr: <>Blanchiment<br />&amp; esthétique</>, ar: <>التبييض<br />والتجميل</> },
+    text: { fr: "Des dents plus blanches et un sourire plus harmonieux, avec un résultat qui reste naturel. Le docteur vérifie d'abord que vos dents et vos gencives sont prêtes.", ar: "أسنان أكثر بياضًا وابتسامة أكثر تناسقًا، بنتيجة تبقى طبيعية. يتأكد الدكتور أولًا من أن أسنانك ولثتك جاهزة." },
+    image: "images/blanchiment-dentaire.webp",
+    width: 768,
+    height: 1376,
+    alt: { fr: "Blanchiment dentaire : lampe LED et teintier", ar: "تبييض الأسنان بمصباح LED" },
+  },
+  {
+    position: "pos-3",
+    tag: { fr: "Orthodontie", ar: "تقويم الأسنان" },
+    title: { fr: <>Aligner<br />les dents</>, ar: <>تقويم<br />الأسنان</> },
+    text: { fr: "Dents qui se chevauchent, espaces, mâchoire décalée : on corrige, chez l'adolescent comme chez l'adulte, avec un contrôle à chaque étape.", ar: "أسنان متراكبة، فراغات، فك غير متوازن: نصحح ذلك عند المراهق والبالغ، مع فحص في كل مرحلة." },
+    image: "images/orthodontie-gouttiere.webp",
+    width: 768,
+    height: 1376,
+    alt: { fr: "Orthodontie à Salé : gouttière d'alignement transparente", ar: "مصففات أسنان شفافة" },
+  },
+  {
+    position: "pos-2",
+    tag: { fr: "Enfants", ar: "الأطفال" },
+    title: { fr: <>Les soins<br />des plus jeunes</>, ar: <>العلاجات<br />للصغار</> },
+    text: { fr: "On prend le temps d'expliquer et de rassurer, pour que la première visite chez le dentiste se passe bien. Contrôles, prévention et soins des dents de lait.", ar: "نأخذ الوقت لنشرح ونطمئن الطفل، حتى تمر زيارته الأولى لطبيب الأسنان بشكل جيد. فحوصات ووقاية وعلاج الأسنان اللبنية." },
+    image: "https://images.unsplash.com/photo-1777446523856-e7acffa844a7?auto=format&fit=crop&w=700&q=70",
+    alt: { fr: "Brosses à dents en bambou, prévention dentaire", ar: "فرشاة أسنان من الخيزران، الوقاية" },
+  },
+  {
+    position: "pos-4",
+    tag: { fr: "Soins courants", ar: "العلاجات اليومية" },
+    title: { fr: <>Détartrage, caries<br />&amp; urgences</>, ar: <>إزالة الجير، التسوس<br />والحالات الطارئة</> },
+    text: { fr: "Tartre, carie, dent cassée, gencive qui saigne ou rage de dents. En cas d'urgence, appelez : on fait le maximum pour vous recevoir rapidement.", ar: "الجير، التسوس، سن مكسورة، لثة تنزف أو ألم حاد في الأسنان. في حالة طارئة، اتصل بنا: نفعل ما بوسعنا لاستقبالك بسرعة." },
+    image: "https://i.pinimg.com/736x/86/d4/fc/86d4fce1c20f60ae49651926026ab8d2.jpg",
+    alt: { fr: "Miroir et sonde dentaire sur fond blanc", ar: "مرآة ومسبار أسنان على خلفية بيضاء" },
+  },
+];

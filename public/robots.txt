@@ -1,0 +1,5 @@
+# Tous les moteurs de recherche et assistants IA peuvent lire le site
+User-agent: *
+Allow: /
+
+Sitemap: https://www.jud-dental-center.ma/sitemap.xml
